@@ -1,0 +1,2608 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SKP Schedule Sync//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Расписание ПД-23/1
+X-WR-TIMEZONE:Asia/Yekaterinburg
+BEGIN:VTIMEZONE
+TZID:Asia/Yekaterinburg
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0500
+TZOFFSETTO:+0500
+TZNAME:+05
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:skp-20260901-p5-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260901T154500
+DTEND;TZID=Asia/Yekaterinburg:20260901T171500
+SUMMARY:Кураторский час[12]\nСабирьянова Р.Ф.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Сабирьянова Р.Ф.\nАудитори
+ я: Аудитория 12
+LOCATION:Аудитория 12
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Кураторский час[12]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260901-p6-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260901T172500
+DTEND;TZID=Asia/Yekaterinburg:20260901T185500
+SUMMARY:Специальная техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Специальная техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260902-p4-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260902T140000
+DTEND;TZID=Asia/Yekaterinburg:20260902T153000
+SUMMARY:Иностр язык (П)[12]\nСкоросова А.В.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Скоросова А.В.\nАудитория: 
+ Аудитория 12
+LOCATION:Аудитория 12
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Иностр язык (П)[12]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260902-p5-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260902T154500
+DTEND;TZID=Asia/Yekaterinburg:20260902T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260902-p6-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260902T172500
+DTEND;TZID=Asia/Yekaterinburg:20260902T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260903-p1-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260903T083000
+DTEND;TZID=Asia/Yekaterinburg:20260903T100000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260903-p2-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260903T101500
+DTEND;TZID=Asia/Yekaterinburg:20260903T114500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260904-p5-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260904T154500
+DTEND;TZID=Asia/Yekaterinburg:20260904T171500
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260904-p6-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260904T172500
+DTEND;TZID=Asia/Yekaterinburg:20260904T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260905-p1-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260905T083000
+DTEND;TZID=Asia/Yekaterinburg:20260905T100000
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260905-p2-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260905T101500
+DTEND;TZID=Asia/Yekaterinburg:20260905T114500
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260905-p3-ПД-23/1-31.08.2026-05.09.2026, 1 нед.@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260905T120000
+DTEND;TZID=Asia/Yekaterinburg:20260905T133000
+SUMMARY:Физкультура. Инструктаж (П)[Акт. зал]\n
+ Патраков А.И.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: А
+ удитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Физкультура. Инструктаж (П)[Акт. за
+ л]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260907-p2-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T101500
+DTEND;TZID=Asia/Yekaterinburg:20260907T114500
+SUMMARY:Консультация по пересдаче ТСП[Акт. з
+ ал]\nПермяков А.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория Акт. зал\nТип: Консультация
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по пересдаче ТСП[Акт.
+  зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260907-p3-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T120000
+DTEND;TZID=Asia/Yekaterinburg:20260907T133000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260907-p4-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T140000
+DTEND;TZID=Asia/Yekaterinburg:20260907T153000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260907-p5-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T154500
+DTEND;TZID=Asia/Yekaterinburg:20260907T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260907-p6-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260907T172500
+DTEND;TZID=Asia/Yekaterinburg:20260907T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260908-p1-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T083000
+DTEND;TZID=Asia/Yekaterinburg:20260908T100000
+SUMMARY:Спец техника (Л)\nИванов В.Б.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nФормат: Видео-л
+ екция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260908-p3-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T130000
+DTEND;TZID=Asia/Yekaterinburg:20260908T140000
+SUMMARY:'Физкультура Спорт зал (П)[Геолог]\nПа
+ траков А.И.
+DESCRIPTION:Пара: 3 пара (13:00-14:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: М
+ есто проведения Геолог
+LOCATION:Место проведения Геолог
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:'Физкультура Спорт зал (П)[Геолог]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260908-p5-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T154500
+DTEND;TZID=Asia/Yekaterinburg:20260908T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260908-p6-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260908T172500
+DTEND;TZID=Asia/Yekaterinburg:20260908T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260909-p3-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260909T120000
+DTEND;TZID=Asia/Yekaterinburg:20260909T133000
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260909-p4-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260909T140000
+DTEND;TZID=Asia/Yekaterinburg:20260909T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260909-p5-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260909T154500
+DTEND;TZID=Asia/Yekaterinburg:20260909T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260909-p6-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260909T172500
+DTEND;TZID=Asia/Yekaterinburg:20260909T185500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260910-p3-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260910T120000
+DTEND;TZID=Asia/Yekaterinburg:20260910T160000
+SUMMARY:Физкультура "День здоровья" \, Осн. уп
+ р.в правох.орг (П)[Сайма]\nПатраков А.И.
+DESCRIPTION:Пара: 3 пара (12:00-16:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: А
+ удитория Сайма
+LOCATION:Аудитория Сайма
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Физкультура "День здоровья" \, Осн. 
+ упр.в правох.орг (П)[Сайма]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260910-p4-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260910T120000
+DTEND;TZID=Asia/Yekaterinburg:20260910T160000
+SUMMARY:Физкультура "День здоровья" \, Спец. т
+ ехника (П)[Сайма]\nПатраков А.И.
+DESCRIPTION:Пара: 4 пара (12:00-16:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: А
+ удитория Сайма
+LOCATION:Аудитория Сайма
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Физкультура "День здоровья" \, Спец.
+  техника (П)[Сайма]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260910-p5-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260910T120000
+DTEND;TZID=Asia/Yekaterinburg:20260910T160000
+SUMMARY:Физкультура "День здоровья"[Сайма]\nП
+ атраков А.И.
+DESCRIPTION:Пара: 5 пара (12:00-16:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: А
+ удитория Сайма
+LOCATION:Аудитория Сайма
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Физкультура "День здоровья"[Сайма]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260911-p2-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260911T101500
+DTEND;TZID=Asia/Yekaterinburg:20260911T114500
+SUMMARY:Консультация по пересдаче НПП[15]\nПер
+ мяков А.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория 15\nТип: Консультация
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по пересдаче НПП[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260911-p3-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260911T120000
+DTEND;TZID=Asia/Yekaterinburg:20260911T133000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260911-p4-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260911T140000
+DTEND;TZID=Asia/Yekaterinburg:20260911T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260911-p5-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260911T154500
+DTEND;TZID=Asia/Yekaterinburg:20260911T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260911-p6-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260911T172500
+DTEND;TZID=Asia/Yekaterinburg:20260911T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260912-p3-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T120000
+DTEND;TZID=Asia/Yekaterinburg:20260912T133000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260912-p4-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T140000
+DTEND;TZID=Asia/Yekaterinburg:20260912T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260912-p5-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T154500
+DTEND;TZID=Asia/Yekaterinburg:20260912T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260912-p6-ПД-23/1-07.09-12.09.2026 2 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260912T172500
+DTEND;TZID=Asia/Yekaterinburg:20260912T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260914-p1-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T083000
+DTEND;TZID=Asia/Yekaterinburg:20260914T100000
+SUMMARY:Консультация по пересдаче дисциплин
+ ам Уголовный процесс\, Уголовное право\, 
+ Гражданское право и процесс\, Криминалис
+ тика[1]\nПермяков А.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория 1\nТип: Консультация
+LOCATION:Аудитория 1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по пересдаче дисципл
+ инам Уголовный процесс\, Уголовное право
+ \, Гражданское право и процесс\, Криминал
+ истика[1]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260914-p2-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T101500
+DTEND;TZID=Asia/Yekaterinburg:20260914T114500
+SUMMARY:Спец техника (П)[1]\nИванов В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 1
+LOCATION:Аудитория 1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[1]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260914-p3-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T120000
+DTEND;TZID=Asia/Yekaterinburg:20260914T133000
+SUMMARY:Спец техника (П)[1]\nИванов В.Б.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 1
+LOCATION:Аудитория 1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[1]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260914-p4-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260914T140000
+DTEND;TZID=Asia/Yekaterinburg:20260914T153000
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260915-p1-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T083000
+DTEND;TZID=Asia/Yekaterinburg:20260915T100000
+SUMMARY:Спец техника (П)[1]\nИванов В.Б.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 1
+LOCATION:Аудитория 1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[1]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260915-p2-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260915T101500
+DTEND;TZID=Asia/Yekaterinburg:20260915T114500
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260916-p2-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260916T101500
+DTEND;TZID=Asia/Yekaterinburg:20260916T114500
+SUMMARY:ТСП (Пересд Экзамена)[Акт. зал]\nПермя
+ ков А.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория Акт. зал\nТип: Экзамен
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ТСП (Пересд Экзамена)[Акт. зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260916-p4-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260916T140000
+DTEND;TZID=Asia/Yekaterinburg:20260916T153000
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260916-p5-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260916T154500
+DTEND;TZID=Asia/Yekaterinburg:20260916T171500
+SUMMARY:Спец техника (П)[11]\nИванов В.Б.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 11
+LOCATION:Аудитория 11
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[11]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260916-p6-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260916T172500
+DTEND;TZID=Asia/Yekaterinburg:20260916T185500
+SUMMARY:Спец техника (П)[11]\nИванов В.Б.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 11
+LOCATION:Аудитория 11
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[11]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260917-p3-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260917T120000
+DTEND;TZID=Asia/Yekaterinburg:20260917T133000
+SUMMARY:Спец техника (П)[11]\nИванов В.Б.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 11
+LOCATION:Аудитория 11
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[11]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260917-p4-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260917T140000
+DTEND;TZID=Asia/Yekaterinburg:20260917T153000
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260917-p5-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260917T154500
+DTEND;TZID=Asia/Yekaterinburg:20260917T171500
+SUMMARY:Иностр язык (П)[Акт. зал]\nСкоросова А.
+ В.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Скоросова А.В.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Иностр язык (П)[Акт. зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260918-p4-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260918T140000
+DTEND;TZID=Asia/Yekaterinburg:20260918T153000
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260918-p5-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260918T154500
+DTEND;TZID=Asia/Yekaterinburg:20260918T171500
+SUMMARY:Спец техника (П)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260918-p6-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260918T172500
+DTEND;TZID=Asia/Yekaterinburg:20260918T185500
+SUMMARY:Спец техника (П)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260919-p1-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T083000
+DTEND;TZID=Asia/Yekaterinburg:20260919T100000
+SUMMARY:Осн. упр. в правоохр. органах (Л)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260919-p2-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T101500
+DTEND;TZID=Asia/Yekaterinburg:20260919T114500
+SUMMARY:Осн. упр. в правоохр. органах (Л)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260919-p3-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T120000
+DTEND;TZID=Asia/Yekaterinburg:20260919T133000
+SUMMARY:Осн. упр. в правоохр. органах (Л)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260919-p5-ПД-23/1-14.09-19.09.2026 3 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260919T154500
+DTEND;TZID=Asia/Yekaterinburg:20260919T171500
+SUMMARY:НПП (Пересдача ДЗ и Экз.)[5]\nПермяков А
+ .А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория 5
+LOCATION:Аудитория 5
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:НПП (Пересдача ДЗ и Экз.)[5]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260921-p2-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T101500
+DTEND;TZID=Asia/Yekaterinburg:20260921T114500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260921-p3-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T120000
+DTEND;TZID=Asia/Yekaterinburg:20260921T133000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260921-p4-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260921T140000
+DTEND;TZID=Asia/Yekaterinburg:20260921T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260922-p1-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T083000
+DTEND;TZID=Asia/Yekaterinburg:20260922T100000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260922-p2-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T101500
+DTEND;TZID=Asia/Yekaterinburg:20260922T114500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260922-p3-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260922T120000
+DTEND;TZID=Asia/Yekaterinburg:20260922T133000
+SUMMARY:Пересдача по дисциплинам Уголовное 
+ право\, Уголовный процесс\, сдача отчёта 
+ по УП ПМ.01[Акт. зал]\nПермяков А.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пересдача по дисциплинам Уголовно
+ е право\, Уголовный процесс\, сдача отчёт
+ а по УП ПМ.01[Акт. зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260923-p3-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260923T120000
+DTEND;TZID=Asia/Yekaterinburg:20260923T133000
+SUMMARY:Пересдача по дисциплинам Криминалис
+ тика\, Гражданск право и процесс[5]\nПермя
+ ков А.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория 5
+LOCATION:Аудитория 5
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пересдача по дисциплинам Криминал
+ истика\, Гражданск право и процесс[5]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260923-p4-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260923T140000
+DTEND;TZID=Asia/Yekaterinburg:20260923T153000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260923-p5-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260923T154500
+DTEND;TZID=Asia/Yekaterinburg:20260923T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260923-p6-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260923T172500
+DTEND;TZID=Asia/Yekaterinburg:20260923T185500
+SUMMARY:Осн. упр. в правоохр. органах (П)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260924-p2-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T101500
+DTEND;TZID=Asia/Yekaterinburg:20260924T114500
+SUMMARY:Спец техника (Л)[15]\nИванов В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260924-p3-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T120000
+DTEND;TZID=Asia/Yekaterinburg:20260924T133000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260924-p4-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T140000
+DTEND;TZID=Asia/Yekaterinburg:20260924T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260924-p5-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260924T154500
+DTEND;TZID=Asia/Yekaterinburg:20260924T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260925-p4-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260925T140000
+DTEND;TZID=Asia/Yekaterinburg:20260925T153000
+SUMMARY:Спец техника + Иностранный язык (Пр) (
+ П)[М. Карамова\, 4/4]\nИванов В.Б.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория М. Карамова\, 4/4
+LOCATION:Аудитория М. Карамова\, 4/4
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника + Иностранный язык (Пр
+ ) (П)[М. Карамова\, 4/4]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260925-p5-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260925T154500
+DTEND;TZID=Asia/Yekaterinburg:20260925T171500
+SUMMARY:Спец техника (П)[М. Карамова\, 4/4]\nИван
+ ов В.Б.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория М. Карамова\, 4/4
+LOCATION:Аудитория М. Карамова\, 4/4
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[М. Карамова\, 4/4]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260925-p6-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260925T172500
+DTEND;TZID=Asia/Yekaterinburg:20260925T185500
+SUMMARY:Кружок "3D Моделирование"[4]\nКоваленко
+  Д.Р.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Коваленко Д.Р.\nАудитория: 
+ Аудитория 4
+LOCATION:Аудитория 4
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Кружок "3D Моделирование"[4]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260926-p1-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T083000
+DTEND;TZID=Asia/Yekaterinburg:20260926T100000
+SUMMARY:Пересдача по дисциплине Огневая под
+ готовка[Акт. зал]\nПермяков А.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пересдача по дисциплине Огневая п
+ одготовка[Акт. зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260926-p3-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T120000
+DTEND;TZID=Asia/Yekaterinburg:20260926T133000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260926-p4-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T140000
+DTEND;TZID=Asia/Yekaterinburg:20260926T153000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260926-p5-ПД-23/1-21.09-26.09.2026 4 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260926T154500
+DTEND;TZID=Asia/Yekaterinburg:20260926T171500
+SUMMARY:Осн. упр. в правоохр. органах + отрабо
+ тка (П)[15]\nКустикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15\nТип: Отработка
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах + отра
+ ботка (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260928-p3-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T120000
+DTEND;TZID=Asia/Yekaterinburg:20260928T133000
+SUMMARY:Иностр язык +отработка (П)[12]\nСкоросо
+ ва А.В.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Скоросова А.В.\nАудитория: 
+ Аудитория 12\nТип: Отработка
+LOCATION:Аудитория 12
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Иностр язык +отработка (П)[12]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260928-p4-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T140000
+DTEND;TZID=Asia/Yekaterinburg:20260928T153000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260928-p5-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T154500
+DTEND;TZID=Asia/Yekaterinburg:20260928T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260928-p6-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260928T172500
+DTEND;TZID=Asia/Yekaterinburg:20260928T185500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260929-p1-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T083000
+DTEND;TZID=Asia/Yekaterinburg:20260929T100000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260929-p2-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T101500
+DTEND;TZID=Asia/Yekaterinburg:20260929T114500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260929-p3-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260929T120000
+DTEND;TZID=Asia/Yekaterinburg:20260929T133000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260930-p1-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T083000
+DTEND;TZID=Asia/Yekaterinburg:20260930T100000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260930-p2-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T101500
+DTEND;TZID=Asia/Yekaterinburg:20260930T114500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20260930-p3-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20260930T120000
+DTEND;TZID=Asia/Yekaterinburg:20260930T133000
+SUMMARY:Иностр язык (П)[11]\nСкоросова А.В.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Скоросова А.В.\nАудитория: 
+ Аудитория 11
+LOCATION:Аудитория 11
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Иностр язык (П)[11]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261001-p3-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T120000
+DTEND;TZID=Asia/Yekaterinburg:20261001T133000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261001-p4-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T140000
+DTEND;TZID=Asia/Yekaterinburg:20261001T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261001-p5-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261001T154500
+DTEND;TZID=Asia/Yekaterinburg:20261001T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261002-p3-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T130000
+DTEND;TZID=Asia/Yekaterinburg:20261002T140000
+SUMMARY:Физкультура + Отработка текущих задо
+ лженностей. (Дифф.зач.) Спорт зал[Геолог]\n
+ Патраков А.И.
+DESCRIPTION:Пара: 3 пара (13:00-14:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: М
+ есто проведения Геолог\nТип: Отработка
+LOCATION:Место проведения Геолог
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Физкультура + Отработка текущих за
+ долженностей. (Дифф.зач.) Спорт зал[Геоло
+ г]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261002-p4-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261002T140000
+DTEND;TZID=Asia/Yekaterinburg:20261002T150000
+SUMMARY:Физкультура + Отработка текущих задо
+ лженностей. (Дифф.зач.) Спорт зал[Геолог]\n
+ Патраков А.И.
+DESCRIPTION:Пара: 4 пара (14:00-15:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: М
+ есто проведения Геолог\nТип: Отработка
+LOCATION:Место проведения Геолог
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Физкультура + Отработка текущих за
+ долженностей. (Дифф.зач.) Спорт зал[Геоло
+ г]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261003-p1-ПД-23/1-28.09-03.10.2026 5 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261003T090000
+DTEND;TZID=Asia/Yekaterinburg:20261003T120000
+SUMMARY:Квест "Служба в ОВД"[14]\nКустикова И.А.
+DESCRIPTION:Пара: 1 пара (09:00-12:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 14\nТип: КВСТ
+LOCATION:Аудитория 14
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Квест "Служба в ОВД"[14]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261005-p1-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T083000
+DTEND;TZID=Asia/Yekaterinburg:20261005T091500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-09:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261005-p2-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T092500
+DTEND;TZID=Asia/Yekaterinburg:20261005T101000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 2 пара (09:25-10:10)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261005-p3-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T102000
+DTEND;TZID=Asia/Yekaterinburg:20261005T110500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (10:20-11:05)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261005-p6-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261005T130500
+DTEND;TZID=Asia/Yekaterinburg:20261005T135000
+SUMMARY:Консультация по пересдаче Гражд пра
+ во и процесс[1]\nКустикова И.А.
+DESCRIPTION:Пара: 6 пара (13:05-13:50)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 1\nТип: Консультация
+LOCATION:Аудитория 1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по пересдаче Гражд п
+ раво и процесс[1]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261006-p5-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T154500
+DTEND;TZID=Asia/Yekaterinburg:20261006T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261006-p6-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261006T172500
+DTEND;TZID=Asia/Yekaterinburg:20261006T185500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261007-p1-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261007T083000
+DTEND;TZID=Asia/Yekaterinburg:20261007T100000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261007-p2-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261007T101500
+DTEND;TZID=Asia/Yekaterinburg:20261007T114500
+SUMMARY:Спец техника + Отработка (Л)[15]\nИванов
+  В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15\nТип: Отработка
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника + Отработка (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261007-p3-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261007T120000
+DTEND;TZID=Asia/Yekaterinburg:20261007T133000
+SUMMARY:Иностр язык (П)[12]\nСкоросова А.В.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Скоросова А.В.\nАудитория: 
+ Аудитория 12
+LOCATION:Аудитория 12
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Иностр язык (П)[12]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261008-p4-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261008T140000
+DTEND;TZID=Asia/Yekaterinburg:20261008T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261008-p5-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261008T154500
+DTEND;TZID=Asia/Yekaterinburg:20261008T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261009-p2-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261009T101500
+DTEND;TZID=Asia/Yekaterinburg:20261009T114500
+SUMMARY:Консультация по пересдаче Делопроиз
+ в и режим секрет\, Спец. техника[1]\nИванов 
+ В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 1\nТип: Консультация
+LOCATION:Аудитория 1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по пересдаче Делопро
+ изв и режим секрет\, Спец. техника[1]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261009-p4-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261009T140000
+DTEND;TZID=Asia/Yekaterinburg:20261009T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261009-p5-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261009T154500
+DTEND;TZID=Asia/Yekaterinburg:20261009T171500
+SUMMARY:Осн. упр. в правоохр. органах (П)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261009-p6-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261009T172500
+DTEND;TZID=Asia/Yekaterinburg:20261009T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)\nКуст
+ икова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nФормат: Вид
+ ео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261010-p4-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261010T140000
+DTEND;TZID=Asia/Yekaterinburg:20261010T153000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261010-p5-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261010T154500
+DTEND;TZID=Asia/Yekaterinburg:20261010T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261010-p6-ПД-23/1-05.10-10.10.2026 6 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261010T172500
+DTEND;TZID=Asia/Yekaterinburg:20261010T185500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261012-p5-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261012T154500
+DTEND;TZID=Asia/Yekaterinburg:20261012T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261012-p6-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261012T172500
+DTEND;TZID=Asia/Yekaterinburg:20261012T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261013-p3-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T120000
+DTEND;TZID=Asia/Yekaterinburg:20261013T133000
+SUMMARY:Пересдача по дисцип Спец. техника\, Д
+ елопроизводство[7]\nИванов В.Б.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 7
+LOCATION:Аудитория 7
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пересдача по дисцип Спец. техника\,
+  Делопроизводство[7]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261013-p4-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T140000
+DTEND;TZID=Asia/Yekaterinburg:20261013T153000
+SUMMARY:Иностр язык (П)[14]\nСкоросова А.В.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Скоросова А.В.\nАудитория: 
+ Аудитория 14
+LOCATION:Аудитория 14
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Иностр язык (П)[14]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261013-p5-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T154500
+DTEND;TZID=Asia/Yekaterinburg:20261013T171500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261013-p6-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261013T172500
+DTEND;TZID=Asia/Yekaterinburg:20261013T185500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261014-p3-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261014T120000
+DTEND;TZID=Asia/Yekaterinburg:20261014T133000
+SUMMARY:Осн. упр. в правоохр. органах (П)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261014-p4-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261014T140000
+DTEND;TZID=Asia/Yekaterinburg:20261014T153000
+SUMMARY:Осн. упр. в правоохр. органах (П)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261015-p1-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T083000
+DTEND;TZID=Asia/Yekaterinburg:20261015T100000
+SUMMARY:ТСП\, Уголовное право (Пересд Экзамен
+ а)[15]\nПермяков А.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория 15\nТип: Экзамен
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ТСП\, Уголовное право (Пересд Экзам
+ ена)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261015-p2-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T101500
+DTEND;TZID=Asia/Yekaterinburg:20261015T114500
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261015-p3-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261015T120000
+DTEND;TZID=Asia/Yekaterinburg:20261015T133000
+SUMMARY:Осн. упр. в правоохр. органах (П)[15]\nКу
+ стикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 15
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (П)[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261016-p1-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T083000
+DTEND;TZID=Asia/Yekaterinburg:20261016T100000
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 1 пара (08:30-10:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261016-p2-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T101500
+DTEND;TZID=Asia/Yekaterinburg:20261016T114500
+SUMMARY:Осн. упр. в правоохр. органах (Л)[Акт. з
+ ал]\nКустикова И.А.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Осн. упр. в правоохр. органах (Л)[Акт
+ . зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261016-p3-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261016T120000
+DTEND;TZID=Asia/Yekaterinburg:20261016T133000
+SUMMARY:Консультация ПП по ПМ.02[Акт. зал]\nКус
+ тикова И.А.
+DESCRIPTION:Пара: 3 пара (12:00-13:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория Акт. зал\nТип: Консультация
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация ПП по ПМ.02[Акт. зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261017-p4-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261017T140000
+DTEND;TZID=Asia/Yekaterinburg:20261017T153000
+SUMMARY:Консультация по ВКР[1]\nПермяков А.А.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория 1\nТип: Консультация по дипломно
+ й работе
+LOCATION:Аудитория 1
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по ВКР[1]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261017-p5-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261017T154500
+DTEND;TZID=Asia/Yekaterinburg:20261017T171500
+SUMMARY:Спец техника (П)[7]\nИванов В.Б.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 7
+LOCATION:Аудитория 7
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Спец техника (П)[7]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261017-p6-ПД-23/1-12.10-17.10.2026 7 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261017T172500
+DTEND;TZID=Asia/Yekaterinburg:20261017T185500
+SUMMARY:Иностр язык (Дифф.зач.)[7]\nСкоросова А.
+ В.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Скоросова А.В.\nАудитория: 
+ Аудитория 7
+LOCATION:Аудитория 7
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Иностр язык (Дифф.зач.)[7]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261019-p6-ПД-23/1-19.10-24.10.2026 8 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261019T172500
+DTEND;TZID=Asia/Yekaterinburg:20261019T185500
+SUMMARY:Консультация по дисциплинам Кримино
+ логия\, Уголовно-исполнительное право[11]\
+ nИванов В.Б.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 11\nТип: Консультация
+LOCATION:Аудитория 11
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по дисциплинам Крими
+ нология\, Уголовно-исполнительное право[
+ 11]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261023-p6-ПД-23/1-19.10-24.10.2026 8 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261023T172500
+DTEND;TZID=Asia/Yekaterinburg:20261023T185500
+SUMMARY:Пересдача по дисциплинам Криминолог
+ ия\, Уголовно-исполнительное право[5]\nИва
+ нов В.Б.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 5
+LOCATION:Аудитория 5
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пересдача по дисциплинам Криминол
+ огия\, Уголовно-исполнительное право[5]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261024-p2-ПД-23/1-19.10-24.10.2026 8 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261024T101500
+DTEND;TZID=Asia/Yekaterinburg:20261024T114500
+SUMMARY:Консультация по ВКР[15]\nИванов В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nАудитория: Ауд
+ итория 15\nТип: Консультация по дипломной 
+ работе
+LOCATION:Аудитория 15
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по ВКР[15]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261024-p4-ПД-23/1-19.10-24.10.2026 8 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261024T140000
+DTEND;TZID=Asia/Yekaterinburg:20261024T153000
+SUMMARY:Консультация по ВКР[акт. зал]\nГусейн
+ ова А.Р.
+DESCRIPTION:Пара: 4 пара (14:00-15:30)\nГруппа: ПД-23/1\nП
+ реподаватель: Гусейнова А.Р.\nАудитория: 
+ Аудитория акт. зал\nТип: Консультация по 
+ дипломной работе
+LOCATION:Аудитория акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по ВКР[акт. зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261027-p5-ПД-23/1-26.10-31.10.2026 9 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261027T153000
+DTEND;TZID=Asia/Yekaterinburg:20261027T170000
+SUMMARY:Отработка СОШ №32[Чехова\, 10/2]\nПатрак
+ ов А.И.
+DESCRIPTION:Пара: 5 пара (15:30-17:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: А
+ удитория Чехова\, 10/2\nТип: Отработка
+LOCATION:Аудитория Чехова\, 10/2
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Отработка СОШ №32[Чехова\, 10/2]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261028-p5-ПД-23/1-26.10-31.10.2026 9 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261028T153000
+DTEND;TZID=Asia/Yekaterinburg:20261028T170000
+SUMMARY:Отработка СОШ №32[Чехова\, 10/2]\nПатрак
+ ов А.И.
+DESCRIPTION:Пара: 5 пара (15:30-17:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: А
+ удитория Чехова\, 10/2\nТип: Отработка
+LOCATION:Аудитория Чехова\, 10/2
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Отработка СОШ №32[Чехова\, 10/2]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261029-p5-ПД-23/1-26.10-31.10.2026 9 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261029T153000
+DTEND;TZID=Asia/Yekaterinburg:20261029T170000
+SUMMARY:Отработка СОШ №32[Чехова\, 10/2]\nПатрак
+ ов А.И.
+DESCRIPTION:Пара: 5 пара (15:30-17:00)\nГруппа: ПД-23/1\nП
+ реподаватель: Патраков А.И.\nАудитория: А
+ удитория Чехова\, 10/2\nТип: Отработка
+LOCATION:Аудитория Чехова\, 10/2
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Отработка СОШ №32[Чехова\, 10/2]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261119-p5-ПД-23/1-16.11-21.11 12 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261119T154500
+DTEND;TZID=Asia/Yekaterinburg:20261119T171500
+SUMMARY:Пересдача зачета по дисциплине Проф.
+  этика\nМалова М.С.
+DESCRIPTION:Пара: 5 пара (15:45-17:15)\nГруппа: ПД-23/1\nП
+ реподаватель: Малова М.С.\nТип: Зачёт\nФор
+ мат: Видео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пересдача зачета по дисциплине Пр
+ оф. этика
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261121-p6-ПД-23/1-16.11-21.11 12 неделя@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261121T172500
+DTEND;TZID=Asia/Yekaterinburg:20261121T185500
+SUMMARY:Консультация по ДР Пермяков А.А.\, Неф
+ ёдов Д.В. \, Кустикова И.А.\, Иванов В.Б. 15 ау
+ д.\, Гусейнова А.Р. 5 ауд[Акт.зал]
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nА
+ удитория: Аудитория Акт.зал\nТип: Консуль
+ тация по дипломной работе
+LOCATION:Аудитория Акт.зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Консультация по ДР Пермяков А.А.\, Н
+ ефёдов Д.В. \, Кустикова И.А.\, Иванов В.Б. 15 
+ ауд.\, Гусейнова А.Р. 5 ауд[Акт.зал]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261127-p6-ПД-23/1-Лист1@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261127T172500
+DTEND;TZID=Asia/Yekaterinburg:20261127T185500
+SUMMARY:ПП по ПМ.02 (Дифф.зач.)[7]\nКустикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nАудитория: 
+ Аудитория 7
+LOCATION:Аудитория 7
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ПП по ПМ.02 (Дифф.зач.)[7]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261204-p6-ПД-23/1-Лист1@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261204T172500
+DTEND;TZID=Asia/Yekaterinburg:20261204T185500
+SUMMARY:Отработка "н" по дисциплине Спец. тех
+ ника\nИванов В.Б.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nТип: Отработка\
+ nФормат: Видео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Отработка "н" по дисциплине Спец. т
+ ехника
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261205-p2-ПД-23/1-Лист1@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261205T101500
+DTEND;TZID=Asia/Yekaterinburg:20261205T114500
+SUMMARY:Отработка "н" по дисциплине Спец. тех
+ ника\nИванов В.Б.
+DESCRIPTION:Пара: 2 пара (10:15-11:45)\nГруппа: ПД-23/1\nП
+ реподаватель: Иванов В.Б.\nТип: Отработка\
+ nФормат: Видео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Отработка "н" по дисциплине Спец. т
+ ехника
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261207-p6-ПД-23/1-Лист1@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261207T172500
+DTEND;TZID=Asia/Yekaterinburg:20261207T185500
+SUMMARY:Пересдача по дисциалинам Криминал.\, 
+ Угол. процесс\, Угол. право\, ТСП[Акт. зал]\n
+ Пермяков А.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Пермяков А.А.\nАудитория: А
+ удитория Акт. зал
+LOCATION:Аудитория Акт. зал
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Пересдача по дисциалинам Криминал
+ .\, Угол. процесс\, Угол. право\, ТСП[Акт. за
+ л]
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:skp-20261211-p6-ПД-23/1-Лист1@skp-rasp.ru
+DTSTAMP:20261205T210145Z
+DTSTART;TZID=Asia/Yekaterinburg:20261211T172500
+DTEND;TZID=Asia/Yekaterinburg:20261211T185500
+SUMMARY:Отработка текущих задолженностей\nК
+ устикова И.А.
+DESCRIPTION:Пара: 6 пара (17:25-18:55)\nГруппа: ПД-23/1\nП
+ реподаватель: Кустикова И.А.\nТип: Отрабо
+ тка\nФормат: Видео-лекция
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Отработка текущих задолженностей
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

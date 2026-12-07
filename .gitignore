@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+schedule_sample.json
+frontend.js
+schedule_cache.json
+/calendars/
+!docs/calendars/
+!docs/calendars/*.ics
+.vscode/
+.idea/
